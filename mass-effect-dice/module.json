@@ -1,0 +1,43 @@
+{
+  "id": "mass-effect-dice",
+  "title": "Mass Effect Dice Collection",
+  "description": "Fifteen seven-piece dice sets with character, Normandy and morality-themed natural-20 effects. Unofficial fan project.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Dreamsgon"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "maximum": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "5.1.8"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "sets/garrus-archangel-dice/garrus.js",
+    "sets/joker-dice/joker.js",
+    "sets/legion-geth-dice/legion.js",
+    "sets/liara-tsoni-dice/liara.js",
+    "sets/mass-effect-n7/n7.js",
+    "sets/miranda-lawson-dice/lawson.js",
+    "sets/nihlus-spectre-dice/nihlus.js",
+    "sets/interrupt-dice/interrupts.js",
+    "sets/reaper-dice/reaper.js",
+    "sets/saren-arterius-dice/saren.js",
+    "sets/tali-zorah-dice/tali.js",
+    "sets/wrex-dice/wrex.js"
+  ],
+  "url": "https://github.com/dreamsgon/mass-effect-dice",
+  "manifest": "https://github.com/dreamsgon/mass-effect-dice/releases/latest/download/module.json",
+  "download": "https://github.com/dreamsgon/mass-effect-dice/releases/download/v1.0.0/Mass-Effect-Dice.zip"
+}
